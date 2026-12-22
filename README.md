@@ -1,19 +1,13 @@
 ```text
-~ % git config user.name
-rob delgado
+~ % cat ~/.gitconfig
 
-~ % git config user.location
-san francisco, ca
+[user]
+    name = "rob delgado"
+    location = "san francisco, ca"
+    title = "data manager"
 
-~ % git config user.title
-data manager
-
-~ % git config user.interests
-art, short fiction, programming
-
-~ % git config favorite.artist
-joan miró
-
-~ % git config favorite.short-story
-for esmé—with love and squalor
+[interests]
+    art = "joan miró"
+    short-fiction = "for esmé—with love and squalor"
+    programming = true
 ```
