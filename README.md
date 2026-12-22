@@ -1,6 +1,19 @@
-               __             __     __                __
-   _________  / /_       ____/ /__  / /___ _____ _____/ /___
-  / ___/ __ \/ __ \     / __  / _ \/ / __  / __  / __  / __ \
- / /  / /_/ / /_/ /    / /_/ /  __/ / /_/ / /_/ / /_/ / /_/ /
-/_/   \____/_.___/     \__,_/\___/_/\__, /\__,_/\__,_/\____/
-                                    /____/
+```text
+~ % git config user.name
+rob delgado
+
+~ % git config user.location
+san francisco, ca
+
+~ % git config user.title
+data manager
+
+~ % git config user.interests
+art, short fiction, programming
+
+~ % git config favorite.artist
+joan miró
+
+~ % git config favorite.short-story
+for esmé—with love and squalor
+```
